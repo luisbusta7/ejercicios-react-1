@@ -40,37 +40,37 @@ function App() {
         <nav>
           <ul>
             <li>
-              <a href="/?ejercicio=1">
+              <a href="./?ejercicio=1">
                 Ejercicio 1: Cambiador de color de fondo
               </a>
             </li>
             <li>
-              <a href="/?ejercicio=2">
+              <a href="./?ejercicio=2">
                 Ejercicio 2: Contador de clics
               </a>
             </li>
             <li>
-              <a href="/?ejercicio=3">Ejercicio 3: Lista dinámica</a>
+              <a href="./?ejercicio=3">Ejercicio 3: Lista dinámica</a>
             </li>
             <li>
-              <a href="/?ejercicio=4">Ejercicio 4: Filtro de búsqueda</a>
+              <a href="./?ejercicio=4">Ejercicio 4: Filtro de búsqueda</a>
             </li>
             <li>
-              <a href="/?ejercicio=5">Ejercicio 5: Calculadora sencilla</a>
+              <a href="./?ejercicio=5">Ejercicio 5: Calculadora sencilla</a>
             </li>
             <li>
-              <a href="/?ejercicio=6">Ejercicio 6: Temporizador</a>
+              <a href="./?ejercicio=6">Ejercicio 6: Temporizador</a>
             </li>
             <li>
-              <a href="/?ejercicio=7">Ejercicio 7: Generador de contraseñas</a>
+              <a href="./?ejercicio=7">Ejercicio 7: Generador de contraseñas</a>
             </li>
             <li>
-              <a href="/?ejercicio=8">
+              <a href="./?ejercicio=8">
                 Ejercicio 8: Contador de palabras y caracteres
               </a>
             </li>
             <li>
-              <a href="/?ejercicio=9">Ejercicio 9: Lista de tareas</a>
+              <a href="./?ejercicio=9">Ejercicio 9: Lista de tareas</a>
             </li>
           </ul>
         </nav>

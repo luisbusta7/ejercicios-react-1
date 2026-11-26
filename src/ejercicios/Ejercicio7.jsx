@@ -58,7 +58,7 @@ const Ejercicio7 = () => {
                 <p id="resultado">{resultado}</p>
 
                 <p>
-                    <a href="/">Volver al índice</a>
+                    <a href="./">Volver al índice</a>
                 </p>
             </main>
         </div>

@@ -70,7 +70,7 @@ const Ejercicio3 = () => {
             </ul>
 
             <p>
-            <a href="/">Volver al índice</a>
+            <a href="./">Volver al índice</a>
             </p>
         </main>
         </div>

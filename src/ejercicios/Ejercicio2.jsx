@@ -17,7 +17,7 @@ const Ejercicio2 = () => {
                 {/* Mostramos en pantalla el valor actual del contador. */}
                 <p>Clics: {contador}</p>
                 <p>
-                    <a href="/">Volver al índice</a>
+                    <a href="./">Volver al índice</a>
                 </p>
             </main> 
         </div>

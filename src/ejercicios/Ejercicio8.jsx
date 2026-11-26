@@ -28,7 +28,7 @@ const Ejercicio8 = () => {
                 <p>Caracteres: {textoSinEspacios.length}</p>
 
                 <p>
-                    <a href="/">Volver al índice</a>
+                    <a href="./">Volver al índice</a>
                 </p>
             </main>
         </div>

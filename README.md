@@ -2,6 +2,8 @@
 
 Resolución de los ejercicios de React del máster, hechos con React y Vite (JavaScript).
 
+Demo en vivo: https://luisbusta7.github.io/ejercicios-react-1/
+
 ## Ejercicios
 
 1. Cambiador de color de fondo

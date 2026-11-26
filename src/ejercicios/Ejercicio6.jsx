@@ -46,7 +46,7 @@ const Ejercicio6 = () => {
                 <button onClick={reiniciar}>Reiniciar</button>
 
                 <p>
-                    <a href="/">Volver al índice</a>
+                    <a href="./">Volver al índice</a>
                 </p>
             </main>
         </div>

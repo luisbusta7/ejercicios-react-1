@@ -33,7 +33,7 @@ const Ejercicio1 = () => {
           {/* Al pulsar el botón se ejecuta la función cambiarColor. */}
           <button onClick={cambiarColor}>Cambiar color</button>
           <p>
-            <a href="/">Volver al índice</a>
+            <a href="./">Volver al índice</a>
           </p>
         </main>
       </div>
